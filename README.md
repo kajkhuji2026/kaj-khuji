@@ -121,6 +121,21 @@ alert("চাকরি: "+j+" | এলাকা: "+p);
 </script>
 </body>
 </html>
+<div id="result">
+<h3>চাকরির বিজ্ঞাপন</h3>
+<p>এখানে চাকরির খবর প্রকাশ হবে</p>
+</div>
+
+<script>
+function searchJob(){
+var j=document.getElementById("job").value;
+var p=document.getElementById("place").value;
+alert("চাকরি: "+j+" | এলাকা: "+p);
+}
+</script>
+</body>
+</html>
+
 
 
 
