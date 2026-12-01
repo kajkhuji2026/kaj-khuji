@@ -83,6 +83,46 @@ alert("চাকরি: "+j+" | এলাকা: "+p);
 </script>
 </body>
 </html>
+<input id="job" placeholder="চাকরির নাম">
+<input id="place" placeholder="কোন এলাকায় চাকরি চান">
+<button onclick="searchJob()">খুঁজুন</button>
+</div>
+
+<div id="result">
+<h3>চাকরির বিজ্ঞাপন</h3>
+<p>এখানে চাকরির খবর প্রকাশ হবে</p>
+</div>
+
+<script>
+function searchJob(){
+var j=document.getElementById("job").value;
+var p=document.getElementById("place").value;
+alert("চাকরি: "+j+" | এলাকা: "+p);
+}
+</script>
+</body>
+</html>
+<input id="job" placeholder="চাকরির নাম">
+<input id="place" placeholder="কোন এলাকায় চাকরি চান">
+<button onclick="searchJob()">খুঁজুন</button>
+</div>
+
+<div id="result">
+<h3>চাকরির বিজ্ঞাপন</h3>
+<p>এখানে চাকরির খবর প্রকাশ হবে</p>
+</div>
+
+<script>
+function searchJob(){
+var j=document.getElementById("job").value;
+var p=document.getElementById("place").value;
+alert("চাকরি: "+j+" | এলাকা: "+p);
+}
+</script>
+</body>
+</html>
+
+
 
 
 
