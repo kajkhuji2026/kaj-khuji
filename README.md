@@ -7,42 +7,42 @@
 <title>Kaj-Khuji | চাকরি খুঁজুন</title>
 <style>
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f2f5f7;
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f2f5f7;
 }
 header {
-  background: #008000;
-  color: white;
-  padding: 25px;
-  text-align: center;
+background: #008000;
+color: white;
+padding: 25px;
+text-align: center;
 }
 .box {
-  background: white;
-  padding: 20px;
-  margin: 20px;
-  border-radius: 12px;
-  text-align: center;
+background: white;
+padding: 20px;
+margin: 20px;
+border-radius: 12px;
+text-align: center;
 }
 input {
-  width: 90%;
-  padding: 12px;
-  margin: 10px 0;
-  box-sizing: border-box;
+width: 90%;
+padding: 12px;
+margin: 10px 0;
+box-sizing: border-box;
 }
 button {
-  background: #008000;
-  color: white;
-  border: none;
-  padding: 12px 20px;
-  border-radius: 6px;
-  width: 90%;
+background: #008000;
+color: white;
+border: none;
+padding: 12px 20px;
+border-radius: 6px;
+width: 90%;
 }
 .job {
-  background: white;
-  padding: 15px;
-  margin: 15px;
-  border-radius: 10px;
+background: white;
+padding: 15px;
+margin: 15px;
+border-radius: 10px;
 }
 </style>
 </head>
@@ -69,12 +69,13 @@ button {
 
 <script>
 function searchJob() {
-  var job = document.getElementById("job").value;
-  var place = document.getElementById("place").value;
-  alert("আপনার খোঁজ: " + job + " | এলাকা: " + place);
+var job = document.getElementById("job").value;
+var place = document.getElementById("place").value;
+alert("আপনার খোঁজ: " + job + " | এলাকা: " + place);
 }
 </script>
 
 </body>
 </html>
+
 
